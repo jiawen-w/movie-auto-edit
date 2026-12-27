@@ -1,3 +1,5 @@
+> 本项目已整合到 [ai-video-tools](https://github.com/jiawen-w/ai-video-tools/tree/main/movie-auto-edit)。新版请从该仓库获取，本仓库已归档保留原有版本。
+
 # movie-auto-edit
 
 自动识别电影主角，按音乐节拍生成混剪视频。
